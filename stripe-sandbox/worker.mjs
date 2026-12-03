@@ -1,4 +1,5 @@
 // Prototype isolé : ne traite que les événements Stripe en mode test.
+import { delivery } from "./delivery.mjs";
 const encoder = new TextEncoder();
 const PAYMENT_TYPES = new Set(["checkout.session.completed", "checkout.session.async_payment_succeeded"]);
 const MAX_BODY_BYTES = 256 * 1024;
@@ -75,6 +76,21 @@ export async function receive(request, env, now = Math.floor(Date.now() / 1000))
     return result(400, { error: "invalid_request" });
   }
 
+  if (event?.livemode === false && event.type === "charge.refunded") {
+    const charge = event.data?.object;
+    if (charge?.object !== "charge" || charge.livemode !== false || charge.refunded !== true ||
+        charge.metadata?.offer !== "kit_ia_dirigeant" || !/^pi_[a-zA-Z0-9]+$/.test(charge.payment_intent ?? "")) {
+      return result(200, { received: true, recorded: false });
+    }
+    try {
+      await env.ORDERS.prepare("INSERT INTO kit_test_revocations (payment_intent_id) VALUES (?) ON CONFLICT DO NOTHING")
+        .bind(charge.payment_intent).run();
+      return result(200, { received: true, revoked: true });
+    } catch {
+      return result(503, { error: "storage_unavailable" });
+    }
+  }
+
   const session = event?.data?.object;
   if (event?.livemode !== false || !PAYMENT_TYPES.has(event?.type) ||
       !/^evt_[a-zA-Z0-9]+$/.test(event.id ?? "") || session?.object !== "checkout.session" ||
@@ -89,12 +105,17 @@ export async function receive(request, env, now = Math.floor(Date.now() / 1000))
 
   try {
     const write = await env.ORDERS.prepare(
-      "INSERT INTO kit_test_orders (session_id, payment_intent_id, first_event_id, amount_total) " +
-      "VALUES (?, ?, ?, ?) ON CONFLICT DO NOTHING"
-    ).bind(session.id, session.payment_intent, event.id, session.amount_total).run();
+      "INSERT INTO kit_test_orders (session_id, payment_intent_id, first_event_id, amount_total, browser_ref) " +
+      "VALUES (?, ?, ?, ?, ?) ON CONFLICT DO NOTHING"
+    ).bind(session.id, session.payment_intent, event.id, session.amount_total,
+      /^[0-9a-f]{64}$/.test(session.client_reference_id ?? "") ? session.client_reference_id : null).run();
     return result(200, { received: true, recorded: (write.meta?.changes ?? 0) === 1 });
   } catch {
     return result(503, { error: "storage_unavailable" });
   }
 }
-export default { fetch(request, env) { return receive(request, env); } };
+export default {
+  fetch(request, env) {
+    return new URL(request.url).pathname === "/stripe/webhook" ? receive(request, env) : delivery(request, env);
+  }
+};
