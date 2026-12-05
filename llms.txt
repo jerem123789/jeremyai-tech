@@ -1,48 +1,22 @@
-# L'IA par métier — jeremyai.tech
+# JeremyAI Tech
 
-> Site de référence en français sur les cas d'usage concrets de l'intelligence artificielle par secteur d'activité, destiné aux indépendants, artisans et TPE/PME. Édité par Jérémy GONIN, expert et coach IA freelance en France.
+> Guides IA en français et kits en autonomie pour les dirigeants de TPE, artisans et indépendants. Édité par Jérémy Gonin. JeremyAI.tech publie des ressources ; JeremyAI.fr présente le conseil et la formation sur mesure.
 
-## Ce que couvre ce site
+La méthode : choisir une tâche à faible risque, tester sur des données fictives, mesurer le temps avec la relecture, puis décider si l’usage vaut la peine d’être conservé. L’assistant prépare un brouillon ; l’équipe vérifie et décide. Les exemples ne promettent pas un gain standard et ne remplacent pas un avis professionnel.
 
-Guides détaillés et cas d'usage IA actionnables, métier par métier :
+## Guides et méthodes
 
-- **Artisans & BTP** — plombier/chauffagiste, électricien, paysagiste : devis générés depuis une photo, chiffrage assisté, rapports de conformité dictés, assistant client 24h/24, relances d'impayés, optimisation de tournées, suivi de stock
-- **Immobilier & commerce** — agent immobilier (annonces rédigées en 30 secondes, home staging virtuel, qualification des acquéreurs avant visite, estimation assistée), commerçant (fiches produits, réponses aux avis, prévision des stocks)
-- **Restauration & beauté** — restaurateur (réservations gérées pendant le service, menus traduits et allergènes, analyse et réponse aux avis, prévision d'affluence), coiffeur/esthétique (RDV automatisés, simulation de coupe, fidélisation)
-- **Santé & bien-être** — thérapeute et praticien bien-être (agenda sans secrétariat, notes de séance dictées et anonymisées, vulgarisation, limites RGPD et déontologiques), coach sportif (programmes personnalisés, suivi nutritionnel)
-- **Services professionnels** — avocat (synthèse de dossiers, veille juridique), expert-comptable (saisie automatique, détection d'anomalies), garage automobile (pré-diagnostic, rappels d'entretien)
+- [Premier usage IA en TPE : méthode en sept jours](https://www.jeremyai.tech/blog/premier-usage-ia-dirigeant-tpe.html) : le protocole de test et la mesure du temps.
+- [Tous les guides IA par métier](https://www.jeremyai.tech/metiers/) : index des guides par secteur.
+- [Compte rendu d’intervention](https://www.jeremyai.tech/blog/ia-pour-plombier-chauffagiste.html) : Plombier-chauffagiste : passez de notes de terrain à un brouillon client à relire.
+- [Questions avant devis](https://www.jeremyai.tech/blog/ia-electricien-prompts-devis-rapports.html) : Électricien : repérez les données manquantes avant de chiffrer une demande.
+- [Réponse à un avis](https://www.jeremyai.tech/blog/restaurant-repondre-avis-google-ia.html) : Restaurateur : préparez une réponse courtoise sans ajouter de faits ni exposer le client.
+- [Annonce à relire](https://www.jeremyai.tech/blog/annonce-immobiliere-ia-methode.html) : Agent immobilier : structurez le texte en partant uniquement des éléments vérifiés.
+- [IA et confidentialité dans le bien-être](https://www.jeremyai.tech/blog/therapeute-ia-confidentialite-rgpd.html) : bonnes pratiques pour les brouillons et limites lorsque des données sensibles sont en jeu.
+- [Tous les articles](https://www.jeremyai.tech/blog/) : articles et exemples à suivre.
 
-## Points clés documentés sur le site
+## Offres en autonomie et accompagnement
 
-- Gain moyen constaté : 5 à 10 heures par semaine après environ trois mois
-- Coût de départ : 0 à 25 €/mois pour la plupart des outils
-- Aucune compétence technique requise pour les usages de base
-- Principe directeur répété dans tous les guides : l'IA prépare, le professionnel valide. La responsabilité (normative, sanitaire, juridique, déontologique) reste toujours humaine.
-
-
-## Articles du blog
-
-- [AI Act : ce que les TPE et indépendants doivent vraiment faire en 2026](https://www.jeremyai.tech/blog/ai-act-tpe-obligations-2026.html) — calendrier à jour après l'Omnibus numérique (règlement (UE) 2026/1744), transparence depuis le 2 août 2026 (article 50), formation (article 4), checklist en 6 points.
-- [IA pour électricien : 6 prompts prêts à copier](https://www.jeremyai.tech/blog/ia-electricien-prompts-devis-rapports.html) — devis, compte rendu d'intervention, relance d'impayé, avis Google, qualification de prospect, fiche chantier.
-- [Rédiger une annonce immobilière avec l'IA](https://www.jeremyai.tech/blog/annonce-immobiliere-ia-methode.html) — méthode en 5 étapes, mentions obligatoires, home staging virtuel et transparence AI Act.
-- [Restaurant : répondre aux avis Google avec l'IA](https://www.jeremyai.tech/blog/restaurant-repondre-avis-google-ia.html) — prompt type, modèles de réponses (positif, mitigé, négatif), erreurs à éviter.
-- [Thérapeute et IA : gagner du temps sans risquer le secret](https://www.jeremyai.tech/blog/therapeute-ia-confidentialite-rgpd.html) — données de santé et RGPD, usages autorisés, 5 règles, prompts sans risque.
-- [IA pour plombier et chauffagiste : 7 usages concrets](https://www.jeremyai.tech/blog/ia-pour-plombier-chauffagiste.html) — devis depuis une photo, urgences 24h/24, relances, tournées, comptes rendus.
-
-## Auteur
-
-Jérémy GONIN — expert et coach en intelligence artificielle, freelance, France. Accompagnement des indépendants et TPE/PME : coaching IA, automatisation, formation, création de sites web. Interventions en présentiel et visioconférence partout en France.
-
-- Site principal (services et tarifs) : https://www.jeremyai.fr/
-- Contact : contact@jeremyai.fr
-
-## Pages
-
-- [Accueil — L'IA par métier](https://www.jeremyai.tech/) : panorama des cas d'usage par secteur, FAQ générale
-- [Guides métier](https://www.jeremyai.tech/metiers/) : index des guides détaillés par secteur d'activité
-- [IA pour électricien](https://www.jeremyai.tech/metiers/electricien.html) : chiffrage depuis une photo de tableau, rapports de conformité dictés, pré-diagnostic des dépannages, suivi de stock, veille normative
-- [IA pour agent immobilier](https://www.jeremyai.tech/metiers/agent-immobilier.html) : annonces optimisées, home staging virtuel et ses règles déontologiques, qualification des acquéreurs, estimation assistée, contenu de prospection
-- [IA pour restaurateur](https://www.jeremyai.tech/metiers/restaurateur.html) : réservations pendant le service, menus traduits, fiches allergènes (à vérifier humainement), analyse et réponse aux avis, prévision d'affluence
-- [IA pour thérapeute et praticien bien-être](https://www.jeremyai.tech/metiers/therapeute.html) : agenda sans secrétariat, notes de séance anonymisées, vulgarisation, cadre RGPD et secret professionnel
-- [Blog](https://www.jeremyai.tech/blog/) : articles pratiques
-- [IA pour plombier et chauffagiste](https://www.jeremyai.tech/blog/ia-pour-plombier-chauffagiste.html) : devis par photo, urgences 24h/24, relances d'impayés, plan de démarrage en 3 étapes
+- [Catalogue des kits](https://www.jeremyai.tech/offres/) : kits proposés et conditions d’accès.
+- [Kit IA Dirigeant](https://www.jeremyai.tech/kit-ia-dirigeant/) : guide PDF, cinq consignes et fiche de suivi. Un exemple gratuit figure sur la fiche. Pour le prix et la disponibilité, consulter cette fiche.
+- [Accompagnement IA des dirigeants](https://www.jeremyai.fr/accompagnement-dirigeants-ia) : prestation personnalisée sur le site distinct JeremyAI.fr.
