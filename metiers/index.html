@@ -5,7 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>L'IA métier par métier : guides par secteur | jeremyai.tech</title>
 <meta name="description" content="Un guide complet par métier : électricien, agent immobilier, restaurateur, thérapeute, plombier… Découvrez les usages concrets de l'intelligence artificielle dans votre secteur d'activité.">
-<meta name="keywords" content="IA par métier, IA par secteur d'activité, intelligence artificielle artisan, IA indépendant, IA TPE PME, guide IA métier">
 <meta name="author" content="Jérémy GONIN">
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
 <meta name="geo.region" content="FR">
@@ -38,7 +37,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:10;display:flex;justify-content:
 nav ul{display:flex;gap:1.5rem;list-style:none}
 nav a{color:var(--muted);text-decoration:none;font-size:.9rem;transition:color .2s}
 nav a:hover{color:var(--cyan)}
-@media(max-width:760px){nav ul{display:none}}
+@media(max-width:760px){nav{position:static;align-items:flex-start;flex-direction:column;gap:.45rem;padding:1rem 1.25rem}nav ul{flex-wrap:wrap;gap:.4rem .9rem}main{padding-top:2rem}}
 main{position:relative;z-index:2;max-width:820px;margin:0 auto;padding:7.5rem 1.5rem 4rem}
 .crumb{font-size:.82rem;color:var(--muted);margin-bottom:1.6rem}
 .crumb a{color:var(--muted);text-decoration:none}
@@ -83,7 +82,7 @@ footer a{color:var(--cyan);text-decoration:none}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
 main{max-width:1050px}
-.grid{list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1.3rem;margin-top:2.2rem}
+.grid{list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%, 300px),1fr));gap:1.3rem;margin-top:2.2rem}
 .grid a{display:block;padding:1.6rem;background:var(--card);border:1px solid var(--border);border-radius:16px;text-decoration:none;color:var(--text);backdrop-filter:blur(8px);transition:transform .3s,border-color .3s,box-shadow .3s;height:100%}
 .grid a:hover{transform:translateY(-6px);border-color:rgba(34,211,238,.5);box-shadow:0 10px 40px rgba(34,211,238,.15)}
 .grid .ic{font-size:1.8rem;display:block;margin-bottom:.7rem}
@@ -102,7 +101,8 @@ main{max-width:1050px}
   <ul>
     <li><a href="/#pourquoi">Pourquoi l'IA</a></li>
     <li><a href="/metiers/">Métiers</a></li>
-    <li><a href="/blog/">Blog</a></li>
+    <li><a href="/blog/">Articles</a></li>
+    <li><a href="/offres/">Kits IA</a></li>
     <li><a href="/#contact">Passer à l'action</a></li>
   </ul>
 </nav>
@@ -112,11 +112,11 @@ main{max-width:1050px}
 <h1>L'IA, <span class="gradient-text">m&eacute;tier par m&eacute;tier</span></h1>
 <p class="lede">Chaque m&eacute;tier a ses t&acirc;ches r&eacute;p&eacute;titives, ses urgences et ses angles morts. Ces guides d&eacute;taillent, secteur par secteur, ce que l'intelligence artificielle sait faire concr&egrave;tement &mdash; et par o&ugrave; commencer d&egrave;s cette semaine.</p>
 <ul class="grid">
-<li><a href="/metiers/electricien.html"><span class="ic">⚡</span><strong>L&#x27;IA pour l&#x27;électricien</strong><em>Artisans &amp; BTP</em><span class="ex">Chiffrage depuis une photo de tableau, rapports de conformité dictés, pré-diagnostic des dépannages, suivi de stock.</span></a></li>
-<li><a href="/metiers/agent-immobilier.html"><span class="ic">🏠</span><strong>L&#x27;IA pour l&#x27;agent immobilier</strong><em>Immobilier &amp; commerce</em><span class="ex">Annonces en 30 secondes, home staging virtuel, acquéreurs qualifiés avant la visite, estimation assistée.</span></a></li>
-<li><a href="/metiers/restaurateur.html"><span class="ic">🍽️</span><strong>L&#x27;IA pour le restaurateur</strong><em>Restauration &amp; beauté</em><span class="ex">Réservations gérées pendant le service, menus traduits, avis analysés et répondus, prévision d&#x27;affluence.</span></a></li>
-<li><a href="/metiers/therapeute.html"><span class="ic">🧘</span><strong>L&#x27;IA pour le thérapeute</strong><em>Santé &amp; bien-être</em><span class="ex">Agenda sans secrétariat, notes de séance dictées, contenus de vulgarisation — avec les limites RGPD et déontologiques.</span></a></li>
-<li><a href="/blog/ia-pour-plombier-chauffagiste.html"><span class="ic">🔧</span><strong>L&#x27;IA pour le plombier / chauffagiste</strong><em>Artisans &amp; BTP</em><span class="ex">Devis en 2 minutes depuis une photo, urgences qualifiées 24h/24, relances d&#x27;impayés automatiques.</span></a></li>
+<li><a href="/metiers/electricien.html"><span class="ic">⚡</span><strong>L&#x27;IA pour l&#x27;électricien</strong><em>Artisans &amp; BTP</em><span class="ex">Questions à clarifier avant devis, brouillons de comptes rendus et réponses clients à relire.</span></a></li>
+<li><a href="/metiers/agent-immobilier.html"><span class="ic">🏠</span><strong>L&#x27;IA pour l&#x27;agent immobilier</strong><em>Immobilier &amp; commerce</em><span class="ex">Brouillons d’annonces, questions à poser avant la visite et contenus à vérifier à partir de faits confirmés.</span></a></li>
+<li><a href="/metiers/restaurateur.html"><span class="ic">🍽️</span><strong>L&#x27;IA pour le restaurateur</strong><em>Restauration &amp; beauté</em><span class="ex">Réponses aux avis et brouillons de traduction ; l’équipe vérifie les informations du menu avant diffusion.</span></a></li>
+<li><a href="/metiers/therapeute.html"><span class="ic">🧘</span><strong>L&#x27;IA pour le thérapeute</strong><em>Santé &amp; bien-être</em><span class="ex">Questions générales et contenus publics, en laissant les données de santé hors de l’essai.</span></a></li>
+<li><a href="/blog/ia-pour-plombier-chauffagiste.html"><span class="ic">🔧</span><strong>L&#x27;IA pour le plombier / chauffagiste</strong><em>Artisans &amp; BTP</em><span class="ex">Compte rendu d’intervention à relire, réponses types, préparation de devis et relances.</span></a></li>
 </ul>
 <div class="cta">
 <h2>Votre m&eacute;tier n'est pas encore list&eacute;&nbsp;?</h2>
