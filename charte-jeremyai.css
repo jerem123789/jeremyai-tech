@@ -154,3 +154,8 @@ body > header.ja-header {
   html { scroll-behavior: auto; }
   body :is(.btn, .button, .card, .read-link) { transition: none; }
 }
+
+@media (max-width: 640px) {
+  main table { overflow-wrap: anywhere; }
+  main th, main td { padding-inline: .5rem; }
+}
