@@ -1,0 +1,156 @@
+/* Identité de JeremyAI Tech : références communes à toutes les pages. */
+:root {
+  color-scheme: dark;
+  --ja-bg: #10172b;
+  --ja-glow: #263253;
+  --ja-panel: #1b2540;
+  --ja-edge: #465675;
+  --ja-text: #fff9ed;
+  --ja-muted: #cad3e2;
+  --ja-gold: #ffcf77;
+  --ja-gold-light: #ffe0a6;
+  --ja-ink: #221a10;
+  --ja-radius: 1.15rem;
+  --ja-font: system-ui, -apple-system, "Segoe UI", sans-serif;
+  --bg: var(--ja-bg);
+  --panel: var(--ja-panel);
+  --card: var(--ja-panel);
+  --edge: var(--ja-edge);
+  --line: var(--ja-edge);
+  --border: var(--ja-edge);
+  --text: var(--ja-text);
+  --muted: var(--ja-muted);
+  --sub: var(--ja-muted);
+  --gold: var(--ja-gold);
+  --accent: var(--ja-gold);
+  --cyan: var(--ja-gold);
+  --violet: var(--ja-gold-light);
+  --magenta: var(--ja-gold);
+}
+
+body {
+  background: radial-gradient(ellipse at 87% 2%, var(--ja-glow), transparent 52%), var(--ja-bg);
+  color: var(--ja-text);
+  font-family: var(--ja-font);
+}
+:where(main, footer) a { color: var(--ja-gold); text-underline-offset: .18em; }
+:is(a, button, summary, input, textarea):focus-visible {
+  outline: 3px solid var(--ja-gold-light);
+  outline-offset: 3px;
+}
+h1, h2, h3 { letter-spacing: -.035em; }
+h1 { overflow-wrap: anywhere; }
+body .gradient-text {
+  background: none;
+  color: var(--ja-gold);
+}
+body :is(.panel, .card, .step, .offer, .cta-box, .cta, .box, .note, .usage) {
+  border-radius: var(--ja-radius);
+}
+body .card:hover { border-color: var(--ja-gold); box-shadow: none; }
+body :is(.btn, .button, button[type="submit"], #copy) {
+  min-height: 44px;
+  max-width: 100%;
+  border-radius: .72rem;
+  font-family: inherit;
+  font-weight: 780;
+  box-shadow: none;
+}
+body :is(.btn, .button, button[type="submit"], #copy):not(.secondary, .btn-ghost) {
+  color: var(--ja-ink);
+  background: var(--ja-gold);
+}
+body :is(.btn, .button, button[type="submit"], #copy):not(.secondary, .btn-ghost):hover {
+  color: var(--ja-ink);
+  background: var(--ja-gold-light);
+  box-shadow: none;
+}
+body :is(.btn-ghost, .btn.secondary, .button.secondary) {
+  border-color: var(--ja-edge);
+  color: var(--ja-text);
+}
+body :is(.btn-ghost, .btn.secondary, .button.secondary):hover {
+  border-color: var(--ja-gold);
+  color: var(--ja-gold);
+}
+body > footer { border-top: 1px solid var(--ja-edge); color: var(--ja-muted); }
+body > footer a { color: var(--ja-gold); }
+body > main.ja-legacy { padding-top: clamp(2rem, 5vw, 4rem); }
+main.ja-legacy .cards { grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); }
+
+/* Les quatre destinations restent visibles sans script, y compris sur mobile. */
+body > header.ja-header {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  display: block;
+  border-bottom: 1px solid var(--ja-edge);
+  background: var(--ja-bg);
+}
+.ja-header > nav.ja-nav {
+  position: static;
+  inset: auto;
+  width: min(70rem, calc(100% - 2rem));
+  margin: 0 auto;
+  padding: .55rem 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-direction: row;
+  gap: .25rem 1rem;
+  background: none;
+  border: 0;
+  backdrop-filter: none;
+}
+.ja-nav ul {
+  display: flex;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  flex-wrap: wrap;
+  gap: 0 .4rem;
+}
+.ja-nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  text-decoration: none;
+  text-transform: none;
+  letter-spacing: normal;
+  font-size: .92rem;
+  font-weight: 680;
+  color: var(--ja-muted);
+}
+.ja-nav .ja-brand {
+  flex-shrink: 0;
+  color: var(--ja-text);
+  font-weight: 850;
+  letter-spacing: .07em;
+}
+.ja-nav li a { padding-inline: .5rem; }
+.ja-nav a:hover, .ja-nav a[aria-current] {
+  color: var(--ja-gold);
+  text-decoration: underline;
+  text-underline-offset: .25em;
+}
+.ja-skip {
+  position: absolute;
+  z-index: 20;
+  top: .5rem;
+  left: 1rem;
+  transform: translateY(calc(-100% - 1rem));
+  padding: .55rem 1rem;
+  color: var(--ja-ink);
+  background: var(--ja-gold-light);
+  border-radius: .5rem;
+}
+.ja-skip:focus { transform: none; }
+
+@media (max-width: 640px) {
+  .ja-header > nav.ja-nav { flex-direction: column; align-items: flex-start; gap: 0; }
+  .ja-nav li:first-child a { padding-inline-start: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  body :is(.btn, .button, .card, .read-link) { transition: none; }
+}

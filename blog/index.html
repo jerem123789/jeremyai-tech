@@ -18,7 +18,7 @@
   <meta property="og:locale" content="fr_FR">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:creator" content="@jeremygonin_ia">
-  <meta name="theme-color" content="#05060f">
+  <meta name="theme-color" content="#10172b">
 
   <script type="application/ld+json">
 {
@@ -108,7 +108,7 @@
       --text: #e2e8f0;
       --muted: #94a3b8;
       --card: rgba(15, 20, 40, 0.6);
-      --border: rgba(34, 211, 238, 0.15);
+      --border: rgba(255,207,119, 0.15);
     }
     * { margin: 0; padding: 0; box-sizing: border-box; }
     html { scroll-behavior: smooth; }
@@ -126,8 +126,8 @@
     .grid-layer {
       position: fixed; inset: 0; z-index: 1; pointer-events: none;
       background-image:
-        linear-gradient(rgba(34,211,238,0.05) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(34,211,238,0.05) 1px, transparent 1px);
+        linear-gradient(rgba(255,207,119,0.05) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,207,119,0.05) 1px, transparent 1px);
       background-size: 60px 60px;
       mask-image: radial-gradient(ellipse 80% 60% at 50% 40%, black 30%, transparent 75%);
       -webkit-mask-image: radial-gradient(ellipse 80% 60% at 50% 40%, black 30%, transparent 75%);
@@ -178,8 +178,8 @@
     }
     .card:hover {
       transform: translateY(-6px);
-      border-color: rgba(34, 211, 238, 0.5);
-      box-shadow: 0 10px 40px rgba(34, 211, 238, 0.15);
+      border-color: rgba(255,207,119, 0.5);
+      box-shadow: 0 10px 40px rgba(255,207,119, 0.15);
     }
     .card-head { display: flex; align-items: center; gap: 0.8rem; margin-bottom: 1rem; }
     .card-head .icon { font-size: 1.9rem; }
@@ -207,9 +207,9 @@
       display: inline-block; padding: 0.85rem 1.8rem; border-radius: 10px; text-decoration: none;
       font-weight: 600; font-size: 0.95rem; transition: transform 0.2s, box-shadow 0.2s;
       background: linear-gradient(90deg, var(--cyan), var(--violet));
-      color: #05060f; box-shadow: 0 0 25px rgba(34, 211, 238, 0.3);
+      color: #05060f; box-shadow: 0 0 25px rgba(255,207,119, 0.3);
     }
-    .btn:hover { transform: translateY(-2px); box-shadow: 0 0 40px rgba(34, 211, 238, 0.5); }
+    .btn:hover { transform: translateY(-2px); box-shadow: 0 0 40px rgba(255,207,119, 0.5); }
 
     footer {
       position: relative; z-index: 2; text-align: center; padding: 3rem 1.5rem;
@@ -218,26 +218,13 @@
     }
     footer a { color: var(--cyan); text-decoration: none; }
   </style>
+<link rel="stylesheet" href="/charte-jeremyai.css">
 </head>
-<body>
+<body><a class="ja-skip" href="#contenu">Aller au contenu</a>
+<header class="ja-header"><nav class="ja-nav" aria-label="Navigation principale"><a class="ja-brand" href="/">JEREMYAI.TECH</a><ul><li><a href="/metiers/">Guides métier</a></li><li><a href="/blog/" aria-current="page">Articles</a></li><li><a href="/offres/">Kits IA</a></li></ul></nav></header>
 
-  <div class="grid-layer" aria-hidden="true"></div>
-  <div class="parallax-layer" aria-hidden="true">
-    <div class="orb orb-1"></div>
-    <div class="orb orb-2"></div>
-  </div>
 
-  <nav>
-    <a class="logo" href="/">JEREMYAI.TECH</a>
-    <ul>
-      <li><a href="/#pourquoi">Pourquoi l'IA</a></li>
-      <li><a href="/#secteurs">Votre métier</a></li>
-      <li><a href="/blog/" class="active">Blog</a></li>
-      <li><a href="/#contact">Passer à l'action</a></li>
-    </ul>
-  </nav>
-
-  <main>
+  <main id="contenu" class="ja-legacy">
     <div class="page-head">
       <div class="badge">✦ Guides pratiques &amp; cas d'usage</div>
       <h1>Le <span class="gradient-text">blog</span></h1>
