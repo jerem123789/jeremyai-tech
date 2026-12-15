@@ -10,6 +10,7 @@
   <style>
     :root{color-scheme:dark;--bg:var(--ja-bg);--panel:var(--ja-panel);--text:var(--ja-text);--muted:var(--ja-muted);--gold:var(--ja-gold);--line:var(--ja-edge);--cyan:var(--ja-gold)}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 75% 0,#262947 0,transparent 52%),var(--bg);color:var(--text);font:16px/1.6 system-ui,sans-serif}a{color:var(--cyan)}.wrap{width:min(1120px,calc(100% - 36px));margin:auto}header{border-bottom:1px solid var(--line)}header .wrap{display:flex;justify-content:space-between;align-items:center;gap:18px;padding:20px 0}header a{text-decoration:none}header .brand{color:var(--text);font-weight:850;letter-spacing:.06em}nav{display:flex;gap:20px;flex-wrap:wrap}nav a{color:var(--muted)}nav a[aria-current]{color:var(--gold)}.hero{padding:clamp(55px,9vw,110px) 0 42px}.eyebrow{color:var(--gold);text-transform:uppercase;letter-spacing:.12em;font-size:.85rem;font-weight:800}h1,h2,h3,p{margin:0 0 .9rem}h1{font-size:clamp(2.7rem,7vw,5.6rem);line-height:1.03;letter-spacing:-.055em;max-width:900px}h1 em{color:var(--gold);font-style:normal}h2{font-size:clamp(1.8rem,4vw,2.6rem);line-height:1.15;letter-spacing:-.035em}h3{font-size:1.45rem;line-height:1.25}.lead{font-size:1.18rem;color:var(--muted);max-width:680px}.section-head{margin:34px 0 22px}.cards{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:16px}.card{border:1px solid var(--line);border-radius:22px;background:var(--panel);padding:clamp(22px,3vw,32px);min-height:360px;display:flex;flex-direction:column}.card.featured{background:linear-gradient(145deg,#1a2541,#10182c 70%);border-color:#88714c}.tag{align-self:flex-start;background:#343b48;color:var(--gold);border-radius:999px;padding:.22rem .7rem;font-size:.86rem;font-weight:750;margin-bottom:24px}.card p{color:var(--muted)}.card ul{color:var(--muted);padding-left:1.2rem;margin:0 0 1.5rem}.card li{margin:.35rem 0}.card .bottom{margin-top:auto}.price{font-size:2rem;font-weight:850;color:var(--text);line-height:1.2}.small{font-size:.92rem;color:var(--muted)}.button{display:inline-block;margin-top:16px;padding:.8rem 1.15rem;background:var(--gold);border-radius:10px;text-decoration:none;color:#181b22;font-weight:850;min-height:44px}.button.secondary{background:transparent;color:var(--text);border:1px solid var(--line)}a:focus-visible{outline:3px solid white;outline-offset:3px}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:60px 0}.step{border-top:1px solid var(--line);padding:20px 0}.step strong{color:var(--gold)}.step p{color:var(--muted)}.note{border:1px solid var(--line);border-radius:18px;padding:24px;background:#111a2f;margin:15px 0 70px}.note p{color:var(--muted);margin-bottom:0}footer{border-top:1px solid var(--line);padding:24px 0 36px;color:var(--muted)}@media(max-width:850px){.cards{grid-template-columns:1fr 1fr}.featured{grid-column:1/-1}.steps{grid-template-columns:1fr}}@media(max-width:600px){.cards{grid-template-columns:1fr}.featured{grid-column:auto}.card{min-height:auto}header .wrap{align-items:flex-start;flex-direction:column}nav{gap:14px}.hero{padding-top:50px}}
     .mm{scroll-margin-top:6rem;margin:0 0 42px}.mm .mm-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(18px,4vw,44px);align-items:start}.mm .mm-example{border:1px solid var(--line);border-radius:14px;padding:clamp(13px,3vw,24px);background:#10182c;min-width:0}.mm .mm-example dl{margin:0}.mm .mm-example dt{color:var(--gold);font-weight:750}.mm .mm-example dd{margin:0 0 .75rem;color:var(--text)}.mm .mm-example dd:last-child{margin-bottom:0}.mm .small{margin-top:12px}.mm a.button{max-width:100%}.mm .mm-kicker{margin-bottom:.65rem}@media(max-width:720px){.mm .mm-grid{grid-template-columns:1fr}}
+    .mm details{border-top:1px solid var(--line);margin-top:16px;padding-top:8px}.mm summary{cursor:pointer;min-height:44px;padding:.6rem 0;color:var(--gold);font-weight:750}.mm summary:focus-visible{outline:2px solid currentColor;outline-offset:3px}.mm details p{margin:.35rem 0 0;color:var(--text)}
   </style>
 <link rel="stylesheet" href="/charte-jeremyai.css">
 </head>
@@ -25,13 +26,19 @@
       <div>
         <p><strong>Mémoire Métier</strong> aide à transmettre le savoir-faire que toute l’équipe demande à la même personne. Le principe : recueillir ses explications, les faire valider, puis permettre à l’équipe de retrouver la réponse et sa source.</p>
       </div>
-      <div class="mm-example" aria-label="Exemple fictif, préparé à l’avance">
-        <p class="eyebrow">Exemple fictif · avant / après</p>
+      <div class="mm-example" aria-label="Démonstration sur un exemple fictif">
+        <p class="eyebrow">Exemple fictif · de l’entretien à la réponse</p>
         <dl>
-          <dt>Dans les notes du technicien</dt><dd>« Le modèle est dans le dossier Atelier. Une fois la fiche de passation remplie, dépose-la dans Suivi d’équipe. »</dd>
-          <dt>Question d’un nouveau collègue</dt><dd>« Où trouver et déposer ma fiche de passation ? »</dd>
-          <dt>Réponse et source</dt><dd>« Prenez le modèle dans le dossier Atelier. Déposez la fiche complétée dans Suivi d’équipe. »<br><small>Source fictive : fiche métier « Passation d’équipe », § 2.</small></dd>
+          <dt>1. Extrait d’entretien</dt>
+          <dd>« Le modèle est dans le dossier Atelier. Une fois la fiche remplie, je la dépose dans Suivi d’équipe. »</dd>
+          <dt>2. Fiche métier validée dans le scénario</dt>
+          <dd><strong>Passation d’équipe, § 2.</strong> Prendre le modèle dans le dossier Atelier. Déposer la fiche complétée dans Suivi d’équipe.</dd>
+          <dt>3. Un nouveau collègue pose sa question</dt>
+          <dd><strong>« Où déposer ma fiche de passation ? »</strong><br>« Déposez-la dans Suivi d’équipe. »<br><small>Source : fiche fictive « Passation d’équipe », § 2.</small></dd>
         </dl>
+        <details><summary>Et si la fiche ne contient pas la réponse ?</summary>
+          <p><strong>« Qui doit valider la fiche ? »</strong><br>« La fiche ne précise pas qui valide la passation. Demandez au référent de votre équipe. »</p>
+        </details>
       </div>
     </div>
         <a class="button" href="mailto:contact@jeremyai.fr?subject=D%C3%A9mo%20M%C3%A9moire%20M%C3%A9tier%20%7C%20jeremyai.tech&amp;body=Bonjour%20J%C3%A9r%C3%A9my%2C%0D%0A%0D%0AMon%20entreprise%20%3A%0D%0ALe%20savoir-faire%20que%20nous%20voulons%20transmettre%20%3A%0D%0ANotre%20%C3%A9ch%C3%A9ance%20%28si%20connue%29%20%3A%0D%0A%0D%0AMerci%20%21" aria-describedby="mm-contact">Demander une démo</a>
