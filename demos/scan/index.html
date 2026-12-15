@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>JeremyAI Scan · Atelier des Collines</title>
+  <link rel="icon" href="../../favicon.svg">
+  <link rel="stylesheet" href="../../charte-jeremyai.css">
+  <link rel="stylesheet" href="scan.css">
+  <script defer src="scan.js"></script>
+</head>
+<body>
+<header>
+  <strong><span>◫</span> JeremyAI <span>Scan</span></strong>
+  <a href="#contact">Demander mon diagnostic ↗</a>
+</header>
+<main>
+  <p class="label">Démonstration sur un site fictif</p>
+  <h1>Un visiteur saurait-il <em>vous contacter ?</em></h1>
+  <p class="intro">Explorez la page d’un menuisier du Nord-Isère et comparez trois corrections qui facilitent la demande de devis.</p>
+  <div class="tools" hidden>
+    <div role="group" aria-label="Version de la page">
+      <button aria-pressed="true" id="before">Avant</button>
+      <button aria-pressed="false" id="after">Après</button>
+    </div>
+    <button id="print">Imprimer le rapport</button>
+  </div>
+  <div class="layout">
+    <section class="preview" aria-label="Aperçu mobile">
+      <div class="phone">
+        <div class="brand">⌂ &nbsp; Atelier des Collines</div>
+        <svg viewBox="0 0 360 224" role="img" aria-labelledby="description">
+          <title id="description">Buffet bas en chêne à trois portes rainurées et pieds noirs.</title>
+          <defs>
+            <linearGradient id="wall" x2="1" y2=".6"><stop stop-color="#fff3d8"/><stop offset="1" stop-color="#bca48c"/></linearGradient>
+            <linearGradient id="wood"><stop stop-color="#a86434"/><stop offset=".4" stop-color="#e0a562"/><stop offset="1" stop-color="#955026"/></linearGradient>
+            <pattern id="grain" width="5" height="100" patternUnits="userSpaceOnUse"><path d="M1 0v100" stroke="#572d17" opacity=".55"/></pattern>
+          </defs>
+          <path fill="url(#wall)" d="M0 0h360v224H0z"/>
+          <path fill="#fff6d8" opacity=".56" d="M140 0h55L90 180H35zM210 0h60L165 180h-60z"/>
+          <path fill="#c69467" d="M0 180h360v44H0z"/>
+          <path fill="#76472d" opacity=".45" d="M0 199l64-19h258l-45 19z"/>
+          <path stroke="#30231e" stroke-width="6" d="M69 158v37m216-37v37m16-42v32"/>
+          <path fill="#693819" d="M50 86h252v86H50z"/>
+          <path fill="#efb570" d="M50 86l19-9h250l-17 9z"/>
+          <path fill="#834420" d="M302 86l17-9v84l-17 11z"/>
+          <path fill="url(#wood)" d="M54 91h244v76H54z"/>
+          <path fill="url(#grain)" d="M54 91h244v76H54z"/>
+          <path stroke="#562d16" stroke-width="3" d="M135 90v78m81-78v78"/>
+          <path fill="#304e40" d="M91 53q-22 19-4 29h25q16-10-4-29z"/>
+          <path stroke="#364d38" fill="#53684a" d="M99 55Q94 23 68 14Q67 27 88 30M101 55Q101 28 129 19Q126 35 108 34M99 51Q81 34 68 40Q74 50 96 48"/>
+          <path stroke="#eee1c8" stroke-width="6" d="M224 79h52"/>
+          <path stroke="#644331" stroke-width="5" d="M232 73h45"/>
+        </svg>
+        <div class="copy">
+          <h2 id="headline">Bienvenue</h2>
+          <p>Du premier croquis à la pose, nous façonnons vos meubles en bois.</p>
+          <span id="sample">En savoir plus</span>
+          <a hidden id="quote" href="#devis">Demander un devis</a>
+          <p hidden id="devis" tabindex="-1">Exemple de demande de devis pour un buffet en chêne. Précisez les dimensions et la commune de livraison. Aucun envoi.</p>
+        </div>
+      </div>
+      <small id="caption">Aperçu mobile · Le libellé sans destination est reproduit en texte simple.</small>
+    </section>
+    <section class="report" aria-labelledby="state">
+      <h2 id="state" aria-live="polite">Trois priorités</h2>
+      <p>Atelier des Collines · Contrôles locaux sur la page d’accueil fictive. Ouvrez chaque point pour vérifier la correction.</p>
+      <details open>
+        <summary>Clarifier le titre</summary>
+        <p class="proof">Titre observé — « Bienvenue »</p>
+        <p>Le visiteur peut hésiter sur le métier et la zone desservie.</p>
+        <p><b>Correction</b> · Écrire « <span id="newTitle">Menuiserie sur mesure en Nord-Isère</span> ».</p>
+        <p><b>Contrôle</b> · Repérer le métier et la zone, puis faire relire le titre à un client pour vérifier sa clarté.</p>
+        <small>Effort estimé · 10 min</small>
+      </details>
+      <details>
+        <summary>Faciliter le devis</summary>
+        <p class="proof">« En savoir plus » sans destination</p>
+        <p>Un client prêt à vous solliciter risque de quitter la page.</p>
+        <p><b>Correction</b> · Relier « Demander un devis » à la zone de demande.</p>
+        <p><b>Contrôle</b> · Dans la version corrigée, atteindre le lien avec Tab puis ouvrir l’exemple avec Entrée.</p>
+        <small>Effort estimé · 15 min</small>
+      </details>
+      <details>
+        <summary>Décrire le meuble</summary>
+        <p class="proof">Image informative · alternative vide</p>
+        <p>Un lecteur d’écran risque de manquer les détails du buffet.</p>
+        <p><b>Correction</b> · Décrire le chêne, les portes rainurées et les pieds noirs.</p>
+        <p><b>Contrôle</b> · Vérifier la présence d’une alternative et faire confirmer sa fidélité par une personne. La démo fournit toujours une description accessible.</p>
+        <small>Effort estimé · 5 min</small>
+      </details>
+      <p class="unknown">Taux de conversion inconnu · Aucune donnée de visite ou de demande disponible.</p>
+    </section>
+  </div>
+  <noscript>Les trois fiches présentent les corrections. Pour imprimer, utilisez la commande de votre navigateur.</noscript>
+  <section class="compare">
+    <h2>Atelier des Collines · Avant et après</h2>
+    <div><p>« Bienvenue »</p><p>« Menuiserie sur mesure en Nord-Isère »</p></div>
+    <div><p>« En savoir plus » sans destination</p><p>« Demander un devis » ouvre une demande fictive.</p></div>
+    <div><p>Description du meuble absente</p><p>Buffet bas en chêne à trois portes rainurées et pieds noirs.</p></div>
+  </section>
+  <section id="contact">
+    <h2>Et sur votre site ?</h2>
+    <p>Préparez votre demande pour Jérémy. Vous gardez la main sur l’envoi dans votre messagerie.</p>
+    <a class="button" href="mailto:contact@jeremyai.fr?subject=JeremyAI%20Scan%20-%20diagnostic&amp;body=Bonjour%20J%C3%A9r%C3%A9my%2C%0AJe%20souhaite%20un%20diagnostic%20de%20mon%20site.%0AURL%20publique%20%3A%20%0AActivit%C3%A9%20%3A%20%0AObjectif%20%3A%20">Demander mon diagnostic</a>
+    <p><span>Sans messagerie configurée, copiez ce modèle pour</span> <b>contact@jeremyai.fr</b>.</p>
+    <div id="model">Objet : JeremyAI Scan - diagnostic
+
+Bonjour Jérémy,
+Je souhaite un diagnostic de mon site.
+URL publique :
+Activité :
+Objectif :</div>
+    <button hidden id="duplicate">Copier le modèle</button>
+    <span role="status"></span>
+  </section>
+</main>
+</body></html>
