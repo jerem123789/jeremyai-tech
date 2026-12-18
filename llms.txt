@@ -6,13 +6,13 @@ La méthode : choisir une tâche à faible risque, tester sur des données ficti
 
 ## Guides et méthodes
 
-- [Premier usage IA en TPE : méthode en sept jours](https://www.jeremyai.tech/blog/premier-usage-ia-dirigeant-tpe.html) : le protocole de test et la mesure du temps.
+- [Premier usage IA en TPE : méthode en sept jours](https://www.jeremyai.tech/blog/premier-usage-ia-dirigeant-tpe) : le protocole de test et la mesure du temps.
 - [Tous les guides IA par métier](https://www.jeremyai.tech/metiers/) : index des guides par secteur.
-- [Compte rendu d’intervention](https://www.jeremyai.tech/blog/ia-pour-plombier-chauffagiste.html) : Plombier-chauffagiste : passez de notes de terrain à un brouillon client à relire.
-- [Questions avant devis](https://www.jeremyai.tech/blog/ia-electricien-prompts-devis-rapports.html) : Électricien : repérez les données manquantes avant de chiffrer une demande.
-- [Réponse à un avis](https://www.jeremyai.tech/blog/restaurant-repondre-avis-google-ia.html) : Restaurateur : préparez une réponse courtoise sans ajouter de faits ni exposer le client.
-- [Annonce à relire](https://www.jeremyai.tech/blog/annonce-immobiliere-ia-methode.html) : Agent immobilier : structurez le texte en partant uniquement des éléments vérifiés.
-- [IA et confidentialité dans le bien-être](https://www.jeremyai.tech/blog/therapeute-ia-confidentialite-rgpd.html) : bonnes pratiques pour les brouillons et limites lorsque des données sensibles sont en jeu.
+- [Compte rendu d’intervention](https://www.jeremyai.tech/blog/ia-pour-plombier-chauffagiste) : Plombier-chauffagiste : passez de notes de terrain à un brouillon client à relire.
+- [Questions avant devis](https://www.jeremyai.tech/blog/ia-electricien-prompts-devis-rapports) : Électricien : repérez les données manquantes avant de chiffrer une demande.
+- [Réponse à un avis](https://www.jeremyai.tech/blog/restaurant-repondre-avis-google-ia) : Restaurateur : préparez une réponse courtoise sans ajouter de faits ni exposer le client.
+- [Annonce à relire](https://www.jeremyai.tech/blog/annonce-immobiliere-ia-methode) : Agent immobilier : structurez le texte en partant uniquement des éléments vérifiés.
+- [IA et confidentialité dans le bien-être](https://www.jeremyai.tech/blog/therapeute-ia-confidentialite-rgpd) : bonnes pratiques pour les brouillons et limites lorsque des données sensibles sont en jeu.
 - [Tous les articles](https://www.jeremyai.tech/blog/) : articles et exemples à suivre.
 
 ## Offres en autonomie et accompagnement
