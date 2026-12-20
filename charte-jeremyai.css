@@ -159,3 +159,86 @@ body > header.ja-header {
   main table { overflow-wrap: anywhere; }
   main th, main td { padding-inline: .5rem; }
 }
+
+/* Navigation et lecture. Les anciens guides positionnaient toute balise nav en fixe. */
+.ja-nav .ja-brand::before {
+  content: "";
+  flex: 0 0 1.2rem;
+  height: 1.2rem;
+  background: var(--ja-gold);
+  clip-path: polygon(50% 0,64% 36%,100% 50%,64% 64%,50% 100%,36% 64%,0 50%,36% 36%);
+  margin-inline-end: .5rem;
+}
+.ja-nav ul { display:flex; flex-wrap:wrap; }
+body .ja-nav a { line-height:1.35; }
+.ja-skip:focus-visible { background:var(--ja-gold-light); color:var(--ja-ink); }
+main [id] { scroll-margin-block-start: 1.25rem; }
+main :is(h1,h2,h3) { text-wrap:balance; overflow-wrap:break-word; }
+main p, main li { overflow-wrap:anywhere; }
+body > main.ja-legacy article .lead { color:var(--ja-muted); font-size:clamp(1.05rem,2vw,1.22rem); margin-block:1rem; }
+body > main article .byline { font-size:.94rem; padding-bottom:1.25rem; margin-bottom:1.25rem; }
+body > main article :is(ul,ol) { padding-inline-start:1.4rem; margin-inline-start:0; }
+body main nav.guide-toc {
+  position:static; inset:auto; display:block; padding:1.1rem 1.35rem;
+  margin:1.25rem 0 2rem; background:var(--ja-panel); border:1px solid var(--ja-edge);
+  border-radius:1rem; backdrop-filter:none; text-align:left;
+}
+body main nav.guide-toc ul {
+  margin:.6rem 0 0; padding:0; display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));
+  gap:0 1.4rem; list-style:none;
+}
+body main nav.guide-toc li { margin:0; border-top:1px solid var(--ja-edge); }
+body main nav.guide-toc a {
+  display:flex; align-items:center; gap:.6rem; width:100%; min-height:44px;
+  color:var(--ja-gold); font-size:.97rem; line-height:1.4; padding-block:.42rem;
+}
+.guide-toc a::before { content:"↓"; }
+.guide-toc a:hover { text-decoration:underline; }
+body main article .practice {
+  margin:1.5rem 0 2rem; padding:clamp(1rem,3vw,1.9rem);
+  border-radius:1rem; border:1px solid var(--ja-edge); background:var(--ja-panel);
+}
+.practice :is(h2,h3):first-child { margin-top:0; }
+.practice [id^="consigne-"] {
+  color:var(--ja-text); background:var(--ja-bg); border-left:3px solid var(--ja-gold);
+  padding:1rem; margin:1rem 0 .65rem; border-radius:0 .6rem .6rem 0;
+}
+.practice blockquote { margin:.6rem 0 1rem; padding-inline-start:1rem; border-left:2px solid var(--ja-muted); }
+.practice p:last-child { margin-bottom:0; }
+.copy-button {
+  font:700 .94rem/1.35 var(--ja-font); min-height:44px; cursor:pointer;
+  background:var(--ja-gold); border:1px solid transparent; color:var(--ja-ink);
+  padding:.65rem .95rem; border-radius:.72rem;
+}
+.copy-button:hover { background:var(--ja-gold-light); }
+.copy-button[hidden] { display:none; }
+article .copy-button { margin-bottom:1.1rem; }
+.ja-feedback { display:block; font-size:.94rem; color:var(--ja-text); }
+.ja-feedback:empty { position:absolute; }
+main article .faq summary { cursor:pointer; padding:1rem 2.8rem 1rem 1rem; line-height:1.45; color:var(--ja-text); font-weight:700; }
+main article .faq details { margin-bottom:.8rem; background:var(--ja-panel); border:1px solid var(--ja-edge); border-radius:.8rem; }
+main article .faq summary:focus-visible { outline-offset:-4px; }
+main article .faq details p { padding:0 1rem 1rem; margin:0; }
+body > footer.ja-footer {
+  display:block; box-sizing:border-box; width:100%; max-width:none;
+  padding:2rem max(1rem,calc(50% - 35rem)); margin:0; color:var(--ja-muted);
+  font:400 .94rem/1.6 var(--ja-font); background:#0b1224; text-align:left;
+}
+body .ja-footer p { max-width:none; font-size:inherit; margin:0 0 .5rem; color:inherit; }
+.ja-footer .ja-links { display:flex; flex-wrap:wrap; gap:0 1.35rem; }
+.ja-footer .ja-links a { display:inline-flex; align-items:center; min-height:44px; }
+body .ja-footer a { text-decoration:underline; text-underline-offset:.2em; }
+.ja-footer a:hover { color:var(--ja-gold-light); }
+@media(max-width:640px) {
+  body .ja-header .ja-nav { padding:.28rem 0 .4rem; }
+  body .ja-nav ul { display:flex; flex-wrap:wrap; gap:0; justify-content:space-between; width:100%; max-width:22rem; }
+  body .ja-nav li a { padding-inline:.25rem; font-size:.91rem; }
+  body .ja-nav li:last-child a { padding-inline-end:0; }
+  body main article .usage { padding:1.1rem; }
+  body > main.ja-legacy { padding-inline:1rem; }
+}
+@media (prefers-reduced-motion:reduce) {
+  html:root { scroll-behavior:auto; }
+  body *, body *::after, body *::before { transition-duration:0s !important; animation:none !important; }
+}
