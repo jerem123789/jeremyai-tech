@@ -1,6 +1,6 @@
 # JeremyAI Tech
 
-> Guides IA en français et kits en autonomie pour les dirigeants de TPE, artisans et indépendants. Édité par Jérémy Gonin. JeremyAI.tech publie des ressources ; JeremyAI.fr présente le conseil et la formation sur mesure.
+> Guides IA en français et kits en autonomie pour les dirigeants de TPE, artisans et indépendants. Édité par Jérémy Gonin, architecte IA à Bourgoin-Jallieu (Isère). JeremyAI.tech publie des ressources ; JeremyAI.fr présente le conseil et la formation sur mesure.
 
 La méthode : choisir une tâche à faible risque, tester sur des données fictives, mesurer le temps avec la relecture, puis décider si l’usage vaut la peine d’être conservé. L’assistant prépare un brouillon ; l’équipe vérifie et décide. Les exemples ne promettent pas un gain standard et ne remplacent pas un avis professionnel.
 
@@ -18,5 +18,5 @@ La méthode : choisir une tâche à faible risque, tester sur des données ficti
 ## Offres en autonomie et accompagnement
 
 - [Catalogue des kits](https://www.jeremyai.tech/offres/) : kits proposés et conditions d’accès.
-- [Kit IA Dirigeant](https://www.jeremyai.tech/kit-ia-dirigeant/) : guide PDF, cinq consignes et fiche de suivi. Un exemple gratuit figure sur la fiche. Pour le prix et la disponibilité, consulter cette fiche.
+- [Kit IA Dirigeant](https://www.jeremyai.tech/kit-ia-dirigeant/) : guide PDF, cinq consignes et fiche de suivi. Un exemple gratuit et une fiche de suivi remplie avec des données fictives figurent sur la fiche. Pour le prix et la disponibilité, consulter cette fiche.
 - [Accompagnement IA des dirigeants](https://www.jeremyai.fr/accompagnement-dirigeants-ia) : prestation personnalisée sur le site distinct JeremyAI.fr.

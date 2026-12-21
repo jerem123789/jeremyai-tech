@@ -159,3 +159,57 @@ body > header.ja-header {
   main table { overflow-wrap: anywhere; }
   main th, main td { padding-inline: .5rem; }
 }
+
+/* Bloc « essayer le kit » en fin d'article et de guide (audit du 21/12/2026) :
+   le .tech fait essayer la méthode, le .fr propose sa mise en place. */
+.ja-kit-cta {
+  margin: 2.4rem 0;
+  padding: clamp(18px, 4vw, 30px);
+  border: 1px solid #88714c;
+  border-radius: var(--ja-radius);
+  background: linear-gradient(145deg, #1a2541, #10182c 70%);
+}
+.ja-kit-cta .ja-kit-kicker {
+  margin: 0 0 .5rem;
+  color: var(--ja-gold);
+  font-size: .78rem;
+  font-weight: 800;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+.ja-kit-cta h2 { margin: 0 0 .6rem; font-size: clamp(1.35rem, 3.6vw, 1.8rem); line-height: 1.2; }
+.ja-kit-cta p { color: var(--ja-muted); }
+.ja-kit-cta .ja-kit-exemple {
+  margin: 1rem 0;
+  padding: 1rem 1.1rem;
+  border: 1px dashed var(--ja-edge);
+  border-radius: .9rem;
+  background: rgba(16, 23, 43, .6);
+}
+.ja-kit-cta .ja-kit-exemple ul { margin: .4rem 0 0; padding-left: 1.2rem; color: var(--ja-muted); }
+.ja-kit-actions { display: flex; flex-wrap: wrap; gap: .6rem; margin: 1rem 0 .4rem; }
+.ja-kit-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: .7rem 1.1rem;
+  border-radius: .72rem;
+  border: 1px solid var(--ja-gold);
+  background: var(--ja-gold);
+  color: var(--ja-ink) !important;
+  font-weight: 780;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.ja-kit-btn:hover { background: var(--ja-gold-light); }
+.ja-kit-btn.ja-kit-btn--ghost { background: transparent; border-color: var(--ja-edge); color: var(--ja-text) !important; }
+.ja-kit-btn.ja-kit-btn--ghost:hover { border-color: var(--ja-gold); color: var(--ja-gold) !important; }
+.ja-kit-cta .ja-kit-note { margin: .4rem 0 0; font-size: .92rem; }
+@media (max-width: 520px) {
+  .ja-kit-actions { flex-direction: column; }
+  .ja-kit-btn { width: 100%; white-space: normal; text-align: center; }
+}
+
+body .ja-kit-cta h2 { padding-left: 0; }
+body .ja-kit-cta h2::before, body .ja-kit-cta h2::after { content: none; display: none; }
