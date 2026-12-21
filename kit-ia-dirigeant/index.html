@@ -15,6 +15,9 @@
   .eyebrow{font-size:.78rem;color:var(--ja-gold);text-transform:uppercase;letter-spacing:.1em;font-weight:800}
   .notice{font-size:.94rem}
   .money{white-space:nowrap}
+  .pro-note{white-space:nowrap}
+  .pro-note::before{content:"· "}
+  @media(max-width:26rem){.pro-note{display:block}.pro-note::before{content:none}}
   .hero,.checkout{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);align-items:center;gap:clamp(1.5rem,4vw,3rem)}
   .hero{padding-block:clamp(1.8rem,5vw,4.5rem)}
   .hero p:last-child{margin:1rem 0 0}
@@ -136,7 +139,7 @@
         <a class="btn" href="#acheter"><span>Voir le kit à <span class="money">49&nbsp;€</span></span></a>
         <a class="btn secondary" href="#essai">Essayer gratuitement</a>
       </div>
-      <p class="notice">Achat unique · Sans abonnement · SIRET requis</p>
+      <p class="notice">Achat unique · Sans abonnement <span class="pro-note">SIRET requis</span></p>
     </div>
     <aside class="sample" aria-labelledby="titre-exemple">
       <p class="eyebrow">Simulation · Données fictives</p>

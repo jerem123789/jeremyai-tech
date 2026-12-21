@@ -33,7 +33,7 @@
 
   if (page === '/kit-ia-dirigeant/') signal('kit_view');
   if (/^\/(blog|metiers)\/.+/.test(page)) {
-    const article = document.querySelector('main article');
+    const article = document.querySelector('main article') || document.querySelector('main');
     if (article && 'IntersectionObserver' in window) {
       // Un repère de profondeur de lecture, sans prétendre que le guide a été lu.
       const observer = new IntersectionObserver(entries => {
