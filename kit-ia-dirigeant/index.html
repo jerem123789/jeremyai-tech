@@ -292,18 +292,12 @@ siret.addEventListener('blur', () => {
 siret.addEventListener('invalid', showSiretError);
 help.textContent = 'Vous pouvez coller le numéro avec des espaces.';
 
-// La prévisualisation Cloudflare ne doit jamais ouvrir de paiement réel.
-const isPreview = location.hostname.endsWith('.pages.dev');
-if (isPreview) {
-  payButton.textContent = 'Aperçu · paiement désactivé';
-  payButton.disabled = true;
-}
 purchaseForm.addEventListener('submit', event => {
-  if (isPreview || payButton.disabled) {
+  if (payButton.disabled) {
     event.preventDefault();
     return;
   }
   payButton.disabled = true;
 });
-window.addEventListener('pageshow', () => { payButton.disabled = isPreview; });
+window.addEventListener('pageshow', () => { payButton.disabled = false; });
 </script></body></html>
