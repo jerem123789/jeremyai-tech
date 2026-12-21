@@ -1,26 +1,306 @@
 <!doctype html>
-<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="index,follow"><link rel="canonical" href="https://www.jeremyai.tech/kit-ia-dirigeant/"><meta name="description" content="Kit IA Dirigeant, une méthode pratique pour tester l'intelligence artificielle sur une tâche réelle dans une TPE."><title>Kit IA Dirigeant | JeremyAI</title><style>
-:root{color-scheme:dark;--bg:var(--ja-bg);--panel:var(--ja-panel);--text:var(--ja-text);--muted:var(--ja-muted);--accent:var(--ja-gold);--line:var(--ja-edge)}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 75% 4%,#252c48,transparent 55%),var(--bg);color:var(--text);font:16px/1.6 system-ui,sans-serif}a{color:var(--accent)}header,main,footer{width:min(1100px,calc(100% - 36px));margin:auto}header{display:flex;justify-content:space-between;align-items:center;padding:24px 0;border-bottom:1px solid var(--line);gap:12px}header a{text-decoration:none;font-weight:840;letter-spacing:.07em;color:var(--text)}header span,.eyebrow{color:var(--accent);font-size:.77rem;letter-spacing:.10em;font-weight:800;text-transform:uppercase}.hero{padding:clamp(34px,8vw,95px) 0 42px;display:grid;grid-template-columns:1.55fr 1fr;gap:40px;align-items:center}h1,h2,h3,p{margin:0 0 .75rem}h1{font-size:clamp(2.5rem,6.4vw,5.25rem);line-height:1.02;letter-spacing:-.06em}h2{font-size:clamp(1.7rem,4vw,2.5rem);line-height:1.12;letter-spacing:-.035em}h3{line-height:1.25}h1 span{display:block;color:var(--accent)}p,li{color:var(--muted)}.lead{max-width:37rem;font-size:1.17rem}section{margin-bottom:28px}.panel,.step{padding:clamp(18px,4vw,34px);border:1px solid var(--line);border-radius:18px;background:var(--panel)}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.step strong{color:var(--accent)}ul{padding-left:1.2rem}.btn,button{display:inline-block;background:var(--accent);color:#17170f;padding:.78rem 1.05rem;border-radius:10px;border:0;text-decoration:none;font:inherit;font-weight:800;cursor:pointer;min-height:44px}.btn:focus-visible,button:focus-visible,a:focus-visible,textarea:focus-visible{outline:3px solid #fff;outline-offset:3px}form label{display:block;margin:.8rem 0 .25rem;font-weight:700}form input:not([type=checkbox]){width:100%;padding:12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--text);font:inherit}form input[type=checkbox]{width:1.2rem;height:1.2rem;vertical-align:middle}form button{margin-top:.7rem}textarea{width:100%;margin:.35rem 0 .7rem;padding:13px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--text);font:inherit;resize:vertical}.notice{font-size:.92rem}.price{font-size:2.1rem;color:var(--text);font-weight:850}footer{padding:20px 0 32px;border-top:1px solid var(--line)}details{border-bottom:1px solid var(--line);padding:.8rem 0}summary{cursor:pointer;font-weight:750}#status{min-height:1.65rem;margin-top:.4rem}@media(max-width:710px){.hero,.grid{grid-template-columns:1fr;gap:14px}.hero{padding-top:35px}header{align-items:flex-start}}
-</style><script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"Kit IA Dirigeant","description":"Kit numérique pour professionnels : guide PDF de neuf pages, cinq consignes texte et fiche de suivi pour tester un premier usage IA en TPE.","brand":{"@type":"Brand","name":"JeremyAI"},"sku":"KIT-IA-DIRIGEANT-1","offers":{"@type":"Offer","url":"https://www.jeremyai.tech/kit-ia-dirigeant/","priceCurrency":"EUR","price":"49.00","availability":"https://schema.org/InStock","seller":{"@type":"Organization","name":"Jérémy Gonin EI","url":"https://www.jeremyai.tech/"}}}</script><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="index,follow"><link rel="canonical" href="https://www.jeremyai.tech/kit-ia-dirigeant/"><meta name="description" content="Testez une tâche sur trois cas fictifs. Guide PDF, cinq consignes et fiche de suivi pour comparer le temps de travail, relecture incluse. Achat pro à 49 €."><title>Kit IA Dirigeant pour TPE en 7 jours · 49 € | JeremyAI Tech</title>
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;font:1rem/1.6 system-ui,sans-serif}
+  main,footer{width:min(70rem,calc(100% - 2rem));margin-inline:auto;overflow-wrap:anywhere}
+  h1,h2,h3,p{margin:0 0 .85rem}
+  h1,h2,h3{line-height:1.12;text-wrap:balance}
+  h1{font-size:clamp(2.5rem,5.9vw,4.7rem);line-height:1.05}
+  h1 span{display:block;color:var(--ja-gold)}
+  h2{font-size:clamp(1.7rem,3.8vw,2.4rem)}
+  h3{font-size:1.2rem}
+  p,li,dt{color:var(--ja-muted)}
+  .lead{max-width:48ch;font-size:clamp(1.06rem,1.8vw,1.24rem)}
+  .eyebrow{font-size:.78rem;color:var(--ja-gold);text-transform:uppercase;letter-spacing:.1em;font-weight:800}
+  .notice{font-size:.94rem}
+  .money{white-space:nowrap}
+  .pro-note{white-space:nowrap}
+  .pro-note::before{content:"· "}
+  @media(max-width:26rem){.pro-note{display:block}.pro-note::before{content:none}}
+  .hero,.checkout{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);align-items:center;gap:clamp(1.5rem,4vw,3rem)}
+  .hero{padding-block:clamp(1.8rem,5vw,4.5rem)}
+  .hero p:last-child{margin:1rem 0 0}
+  .panel,.trial,.sample{padding:clamp(1rem,3.4vw,2.2rem);background:var(--ja-panel);border:1px solid var(--ja-edge);border-radius:var(--ja-radius)}
+  .panel,.results{margin-bottom:clamp(1.5rem,4vw,3rem);scroll-margin-top:1rem}
+  .sample{background:linear-gradient(145deg,var(--ja-panel),var(--ja-bg));border-top:3px solid var(--ja-gold)}
+  .sample h2{font-size:1.5rem}
+  .sample .compare{display:flex;justify-content:space-between;align-items:baseline;gap:.5rem;flex-wrap:wrap;margin:1.2rem 0 .25rem}
+  .compare b{font-size:1.4rem;line-height:1;color:var(--ja-text);font-variant-numeric:tabular-nums}
+  .bar{height:.62rem;background:var(--ja-edge);border-radius:.5rem;overflow:hidden}
+  .bar:before{display:block;content:"";height:100%;background:var(--ja-muted);border-radius:inherit}
+  .bar.assisted:before{width:calc(100% * 28 / 33);background:var(--ja-gold)}
+  .sample a,.more{display:inline-flex;align-items:center;min-height:44px;font-weight:700}
+  .sample a{margin-top:1rem}
+  .actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.5rem}
+  .btn,button{display:inline-flex;justify-content:center;align-items:center;text-align:center;padding:.85rem 1rem;border:1px solid transparent;text-decoration:none;font:inherit;line-height:1.28;cursor:pointer;min-height:44px}
+  .btn.secondary{border:1px solid var(--ja-edge)}
+  .btn > span,button > span{min-width:0;overflow-wrap:anywhere}
+  label{display:block;margin:.9rem 0 .35rem;font-weight:700}
+  input:not([type=checkbox]),textarea{width:100%;min-width:0;padding:.75rem;border:1px solid #8797b5;border-radius:.6rem;background:var(--ja-bg);color:var(--ja-text);font:inherit}
+  textarea{display:block;margin-bottom:1rem;resize:vertical;line-height:1.5}
+  .copy-row{display:flex;gap:.6rem 1rem;align-items:center;flex-wrap:wrap;margin-bottom:1rem}
+  #status{margin:0}
+  .check{padding-left:1rem;border-left:3px solid var(--ja-gold);margin:.5rem 0}
+  .check strong{color:var(--ja-text)}
+  .trials{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:1rem;margin:1.5rem 0}
+  .trial{padding:clamp(1rem,2vw,1.5rem)}
+  .trial dl,.trial dd{margin:0}
+  .trial dl div{display:flex;justify-content:space-between;gap:.4rem;flex-wrap:wrap;padding:.18rem 0}
+  .trial dd{font-variant-numeric:tabular-nums;font-weight:700}
+  .trial dl div:first-child,.trial dl div:nth-last-child(2){border-bottom:1px solid var(--ja-edge);padding-bottom:.65rem;margin-bottom:.5rem}
+  .trial dl div:last-child :is(dt,dd){color:var(--ja-gold);font-weight:750}
+  .result{max-width:80ch}
+  .checkout{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+  .checkout ul{padding-left:1.2rem}
+  .checkout li{margin:.5rem 0}
+  .price{font-size:2.35rem;color:var(--ja-text);font-weight:850;margin:0;line-height:1.2}
+  .purchase{border-top:1px solid var(--ja-edge);padding-top:1rem}
+  .purchase .notice{margin:.4rem 0}
+  .confirmation{display:flex;gap:.65rem;margin:1.25rem 0;font-weight:500;cursor:pointer}
+  .confirmation input{width:1.25rem;height:1.25rem;margin:.13rem 0 0;flex-shrink:0;accent-color:var(--ja-gold)}
+  .purchase button{width:100%;margin-bottom:.75rem}
+  button:disabled{opacity:.7;cursor:progress}
+  #siret-error{color:#ffd2c9;font-weight:700}
+  #siret-error:empty{display:none}
+  #siret[aria-invalid=true]{border-color:#ffae9f}
+  details{border-bottom:1px solid var(--ja-edge)}
+  details:last-child{border-bottom:0}
+  summary{cursor:pointer;min-height:44px;padding:.9rem 0;font-weight:750}
+  footer{padding:1.5rem 0 2rem}
+  @media(max-width:50rem){.hero,.checkout{grid-template-columns:minmax(0,1fr)}}
+  @media(max-width:40rem){.actions{display:grid;grid-template-columns:minmax(0,1fr)}.btn,#copy{width:100%}.copy-row{display:block}#status:not(:empty){margin-top:.5rem}}
+</style><script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "Kit IA Dirigeant",
+  "description": "Un guide PDF de neuf pages, cinq consignes texte et une fiche de suivi pour comparer trois essais en TPE sur sept jours.",
+  "brand": {
+    "@type": "Brand",
+    "name": "JeremyAI Tech"
+  },
+  "sku": "KIT-IA-DIRIGEANT-1",
+  "offers": {
+    "@type": "Offer",
+    "url": "https://www.jeremyai.tech/kit-ia-dirigeant/",
+    "priceCurrency": "EUR",
+    "price": "49.00",
+    "availability": "https://schema.org/InStock",
+    "seller": {
+      "@type": "Organization",
+      "name": "Jérémy Gonin EI",
+      "url": "https://www.jeremyai.tech/"
+    }
+  },
+  "image": "https://www.jeremyai.tech/assets/kit-ia-dirigeant.jpg",
+  "@id": "https://www.jeremyai.tech/kit-ia-dirigeant/#produit",
+  "url": "https://www.jeremyai.tech/kit-ia-dirigeant/"
+}</script><link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/charte-jeremyai.css">
+
+<meta name="author" content="Jérémy Gonin">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="JeremyAI Tech">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Kit IA Dirigeant pour TPE en 7 jours · 49 € | JeremyAI Tech">
+<meta property="og:description" content="Testez une tâche sur trois cas fictifs. Guide PDF, cinq consignes et fiche de suivi pour comparer le temps de travail, relecture incluse. Achat pro à 49 €.">
+<meta property="og:url" content="https://www.jeremyai.tech/kit-ia-dirigeant/">
+<meta property="og:image" content="https://www.jeremyai.tech/assets/kit-ia-dirigeant.jpg">
+<meta property="og:image:alt" content="Kit IA Dirigeant · Cinq consignes et trois essais sur sept jours.">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/jpeg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Kit IA Dirigeant pour TPE en 7 jours · 49 € | JeremyAI Tech">
+<meta name="twitter:description" content="Testez une tâche sur trois cas fictifs. Guide PDF, cinq consignes et fiche de suivi pour comparer le temps de travail, relecture incluse. Achat pro à 49 €.">
+<meta name="twitter:image" content="https://www.jeremyai.tech/assets/kit-ia-dirigeant.jpg">
+<meta name="twitter:image:alt" content="Kit IA Dirigeant · Cinq consignes et trois essais sur sept jours.">
+<script defer src="/interaction.js"></script>
 </head>
 <body><a class="ja-skip" href="#contenu">Aller au contenu</a>
-<header class="ja-header"><nav class="ja-nav" aria-label="Navigation principale"><a class="ja-brand" href="/">JEREMYAI.TECH</a><ul><li><a href="/metiers/">Guides métier</a></li><li><a href="/blog/">Articles</a></li><li><a href="/offres/" aria-current="location">Kits IA</a></li></ul></nav></header>
+<header class="ja-header">
+  <nav class="ja-nav" aria-label="Navigation principale">
+    <a class="ja-brand" href="/">JEREMYAI.TECH</a>
+    <ul>
+      <li><a href="/metiers/">Guides métier</a></li>
+      <li><a href="/blog/">Articles</a></li>
+      <li><a href="/offres/#kits" aria-current="location">Kits IA</a></li>
+    </ul>
+  </nav>
+</header>
 
-<main id="contenu"><section class="hero"><div><p class="eyebrow">Kit IA Dirigeant · réservé aux professionnels</p><h1>Une tâche réelle.<span>Un premier test IA.</span></h1><p class="lead">Vous achetez pour votre entreprise ? Commencez par une tâche qui revient chaque semaine. Le kit vous aide à faire un essai, à vérifier le résultat et à décider si l’IA vous fait vraiment gagner du temps.</p><a class="btn" href="#essai">Essayer un exemple gratuit</a> <a href="#acheter">Voir le kit à 49 €</a></div>
-<aside class="panel"><p class="eyebrow">Le résultat attendu</p><h2>Un usage que votre équipe sait refaire</h2><p>Un mode opératoire simple, des critères de relecture et un moyen de mesurer le gain. Pas besoin de connecter vos logiciels ou vos dossiers clients pour commencer.</p></aside></section>
-<section class="grid" aria-label="La méthode"><article class="step"><strong>01 · Choisir</strong><h3>Une tâche répétitive</h3><p>Relance, compte rendu, réponse type, procédure interne ou brief.</p></article><article class="step"><strong>02 · Tester</strong><h3>Sur un exemple fictif</h3><p>Donnez des consignes précises, puis comparez le brouillon à ce que vous faites aujourd’hui.</p></article><article class="step"><strong>03 · Décider</strong><h3>Mesurer avant de déployer</h3><p>Comptez le temps de préparation et de relecture. Gardez une validation humaine.</p></article></section>
-<section class="panel" id="essai"><p class="eyebrow">Exemple gratuit · 2 minutes</p><h2>Faire un compte rendu qui débouche sur des actions</h2><p>Copiez cette consigne dans l’assistant IA de votre choix. Le cas est fictif. La page n’appelle aucun assistant IA.</p>
-<label for="prompt">Consigne prête à copier</label><textarea id="prompt" readonly rows="9">Transforme les notes fictives ci-dessous en trois blocs : décisions confirmées, actions à faire (action / responsable / échéance) et points à clarifier. Recopie fidèlement les faits. N’invente ni responsable, ni délai, ni décision. S’il manque une information, écris « à confirmer ». N’envoie aucun message.
+<main id="contenu">
+  <section class="hero" aria-labelledby="titre-kit">
+    <div>
+      <p class="eyebrow">Kit numérique · Achat professionnel</p>
+      <h1 id="titre-kit">Kit IA Dirigeant <span>pour TPE</span></h1>
+      <p class="lead">Quelle tâche mérite de passer à l’IA&nbsp;? Comparez trois essais en sept jours, relecture comprise, puis gardez la méthode qui vous convient.</p>
+      <div class="actions">
+        <a class="btn" href="#acheter"><span>Voir le kit à <span class="money">49&nbsp;€</span></span></a>
+        <a class="btn secondary" href="#essai">Essayer gratuitement</a>
+      </div>
+      <p class="notice">Achat unique · Sans abonnement <span class="pro-note">SIRET requis</span></p>
+    </div>
+    <aside class="sample" aria-labelledby="titre-exemple">
+      <p class="eyebrow">Simulation · Données fictives</p>
+      <h2 id="titre-exemple">Trois comptes rendus</h2>
+      <p class="compare">Rédaction manuelle <b>33 min</b></p>
+      <div class="bar" aria-hidden="true"></div>
+      <p class="compare">Avec l’IA, corrections incluses <b>28 min</b></p>
+      <div class="bar assisted" aria-hidden="true"></div>
+      <a href="#mesure">Voir le détail des trois essais</a>
+    </aside>
+  </section>
 
-Notes fictives : l’équipe valide un essai du nouveau formulaire sur trois demandes. Le lancement est prévu mardi prochain. Aucun responsable n’a été désigné pour recueillir les retours. Le budget n’a pas été discuté.</textarea>
-<button id="copy" type="button">Copier la consigne</button><p id="status" role="status"></p><p class="notice"><strong>Le test :</strong> le brouillon doit faire apparaître l’essai sur trois demandes, mais laisser le responsable à confirmer. S’il invente un budget, ne le réutilisez pas tel quel.</p></section>
-<section class="panel" id="acheter"><p class="eyebrow">L’offre complète</p><h2>Kit IA Dirigeant</h2><ul><li>Un guide PDF de neuf pages avec méthode, cas fictifs et contrôles de relecture.</li><li>Cinq consignes prêtes à adapter pour les tâches courantes.</li><li>Une fiche pour suivre trois essais et mesurer le temps réellement gagné.</li></ul><p class="price">49 € <span class="notice">· achat unique, sans abonnement</span></p><p>Un PDF, cinq consignes prêtes à adapter et une fiche de suivi, réunis dans un fichier ZIP. Après paiement confirmé, vous pouvez le télécharger sur cette page et le recevez aussi en pièce jointe à l’adresse e-mail indiquée lors de l’achat.</p><form method="post" action="https://jeremyai-kit-delivery.grmgonin.workers.dev/stripe/start"><label for="company">Dénomination de votre structure</label><input id="company" name="company" required maxlength="120" autocomplete="organization"><label for="siret">SIRET (14 chiffres)</label><input id="siret" name="siret" required inputmode="numeric" pattern="[0-9]{14}" maxlength="14" autocomplete="off"><label class="notice"><input type="checkbox" name="professional" value="yes" required> Je confirme acheter ce kit pour les besoins de mon activité professionnelle et avoir lu les <a href="/conditions-vente-kit/">conditions de vente</a>.</label><p><button type="submit">Continuer vers le paiement Stripe · 49 €</button></p></form><p class="notice">Paiement sécurisé par Stripe ; vérifiez votre adresse e-mail pour recevoir le fichier. Besoin d’aide ? <a href="mailto:contact@jeremyai.fr?subject=Kit%20IA%20Dirigeant">Écrivez-moi</a>.</p></section>
-<section class="panel"><h2>Questions utiles</h2><details><summary>Le kit comprend-il un abonnement à un outil IA ?</summary><p>Non. Il apprend à utiliser l’assistant de votre choix. Les conditions de cet assistant s’appliquent séparément.</p></details><details><summary>Peut-on tester sur des dossiers clients ?</summary><p>Commencez sur du fictif. Ne copiez ni données personnelles ni informations confidentielles dans un assistant non approuvé. Vérifiez ses réponses avant usage.</p></details><details><summary>Quand et comment reçoit-on le fichier ?</summary><p>Après la confirmation du paiement par Stripe, le fichier ZIP est disponible sur la page de retour et envoyé en pièce jointe par e-mail. Si l’e-mail tarde, vérifiez le dossier des courriers indésirables et contactez-moi avec l’adresse utilisée lors de l’achat.</p></details><details><summary>Le kit remplace-t-il un accompagnement ?</summary><p>Il est conçu pour démarrer seul sur une tâche simple. Si vous devez connecter des outils ou déployer l’IA dans toute l’équipe, un accompagnement est une démarche distincte.</p></details></section><section class="panel"><p class="eyebrow">Pour aller plus loin</p><h2>Besoin d’un accompagnement sur votre activité ?</h2><p>Jérémy Gonin, consultant et formateur IA à Bourgoin-Jallieu, accompagne les dirigeants de TPE et PME sur des usages concrets. Le kit se suffit à lui-même ; l’accompagnement est proposé séparément.</p><a class="btn" href="https://www.jeremyai.fr/accompagnement-dirigeants-ia?utm_source=jeremyai.tech&amp;utm_medium=referral&amp;utm_campaign=kit_ia_dirigeant">Voir l’accompagnement sur jeremyai.fr</a></section></main>
-<footer><p>JeremyAI · <a href="/">Retour au site</a> · <a href="/conditions-vente-kit/">Conditions de vente</a> · <a href="/mentions-legales/">Mentions légales</a> · <a href="/confidentialite/">Confidentialité</a></p></footer>
+  <section class="panel" id="essai" aria-labelledby="titre-essai">
+    <p class="eyebrow">Exercice gratuit · Cas fictif</p>
+    <h2 id="titre-essai">Préparer un compte rendu sans inventer de délai</h2>
+    <p>Copiez la consigne dans l’assistant IA de votre choix. Aucun outil n’est connecté à cette page.</p>
+    <label for="prompt">Consigne prête à copier</label>
+    <textarea id="prompt" readonly rows="8">À partir des notes fictives ci-dessous, prépare un compte rendu en trois parties. Distingue les décisions, les actions à mener et les points à clarifier. Pour chaque action, précise le responsable et l’échéance. Écris « à confirmer » pour toute information manquante. N’envoie aucun message.
+
+L’équipe valide une nouvelle fiche d’accueil. Inès préparera le modèle jeudi. Un test est prévu sur trois demandes. Personne n’a encore été désigné pour mener le test et aucune date de test n’a été fixée.</textarea>
+    <div class="copy-row">
+      <button id="copy" type="button">Copier la consigne</button>
+      <p id="status" role="status"></p>
+    </div>
+    <p class="check"><strong>À vérifier.</strong> Inès prépare le modèle jeudi. Si le brouillon lui confie aussi le test ou le programme jeudi, il invente une information. Le responsable et la date du test restent à confirmer.</p>
+    <a class="more" href="/blog/premier-usage-ia-dirigeant-tpe">Lire la méthode gratuite sur sept jours</a>
+  </section>
+
+  <section class="results" id="mesure" aria-labelledby="titre-mesure">
+    <p class="eyebrow">Exemple fictif de suivi</p>
+    <h2 id="titre-mesure">Que gagne-t-on après la relecture&nbsp;?</h2>
+    <p class="result">Chronométrez chaque tâche avec et sans IA. Additionnez le temps de préparation, de génération et de correction. Vérifiez aussi que le résultat est utilisable. Voici une simulation sur trois comptes rendus.</p>
+    <div class="trials">
+      <article class="trial">
+        <h3>Compte rendu A</h3>
+        <dl>
+          <div><dt>Sans IA</dt><dd>12 min</dd></div>
+          <div><dt>Préparation</dt><dd>3 min</dd></div>
+          <div><dt>Génération</dt><dd>1 min</dd></div>
+          <div><dt>Relecture et corrections</dt><dd>5 min</dd></div>
+          <div><dt>Total avec IA</dt><dd>9 min</dd></div>
+          <div><dt>Écart</dt><dd>3 min gagnées</dd></div>
+        </dl>
+      </article>
+      <article class="trial">
+        <h3>Compte rendu B</h3>
+        <dl>
+          <div><dt>Sans IA</dt><dd>10 min</dd></div>
+          <div><dt>Préparation</dt><dd>4 min</dd></div>
+          <div><dt>Génération</dt><dd>1 min</dd></div>
+          <div><dt>Relecture et corrections</dt><dd>6 min</dd></div>
+          <div><dt>Total avec IA</dt><dd>11 min</dd></div>
+          <div><dt>Écart</dt><dd>1 min perdue</dd></div>
+        </dl>
+      </article>
+      <article class="trial">
+        <h3>Compte rendu C</h3>
+        <dl>
+          <div><dt>Sans IA</dt><dd>11 min</dd></div>
+          <div><dt>Préparation</dt><dd>3 min</dd></div>
+          <div><dt>Génération</dt><dd>1 min</dd></div>
+          <div><dt>Relecture et corrections</dt><dd>4 min</dd></div>
+          <div><dt>Total avec IA</dt><dd>8 min</dd></div>
+          <div><dt>Écart</dt><dd>3 min gagnées</dd></div>
+        </dl>
+      </article>
+    </div>
+    <p class="result check"><strong>Décision dans cet exemple fictif.</strong> L’équipe gagne cinq minutes au total, mais en perd une sur le deuxième essai. Elle garde la méthode pour les comptes rendus simples et retravaille la consigne pour les autres.</p>
+  </section>
+  <section class="panel checkout" id="acheter" aria-labelledby="titre-achat">
+    <div>
+      <p class="eyebrow">L’offre complète</p>
+      <h2 id="titre-achat">Kit IA Dirigeant</h2>
+      <p class="price money">49&nbsp;€</p>
+      <p>Achat unique, sans abonnement</p>
+      <p>Le kit rassemble dans un fichier ZIP tout ce qu’il faut pour refaire ces tests en équipe.</p>
+      <ul>
+        <li><strong>Le guide PDF de 9 pages</strong> propose une méthode sur sept jours, des cas fictifs et des points de contrôle.</li>
+        <li><strong>Les 5 consignes à adapter</strong> couvrent la relance de devis, le compte rendu, la réponse à une demande récurrente, la procédure interne et la préparation d’un brief.</li>
+        <li><strong>La fiche de suivi réutilisable</strong> vous aide à comparer les trois essais et à choisir la suite.</li>
+      </ul>
+      <p class="notice">Le kit ne comprend ni abonnement à un outil IA ni accompagnement individuel.</p>
+    </div>
+    <div>
+      <h3>Achat professionnel uniquement</h3>
+      <p>Préparez votre SIRET. Vous indiquerez l’adresse e-mail de livraison sur la page de paiement Stripe.</p>
+      <form method="post" action="https://jeremyai-kit-delivery.grmgonin.workers.dev/stripe/start">
+        <label for="company">Dénomination de votre structure</label>
+        <input id="company" name="company" required maxlength="120" autocomplete="organization">
+        <label for="siret">SIRET (14 chiffres)</label>
+        <input id="siret" name="siret" required inputmode="numeric" pattern="[0-9]{14}" autocomplete="off" aria-describedby="siret-help siret-error" title="Votre SIRET doit contenir 14 chiffres.">
+        <p class="notice" id="siret-help">Saisissez les 14 chiffres<noscript> sans espaces</noscript>.</p>
+        <p class="notice" id="siret-error" role="alert"></p>
+        <label class="confirmation notice"><input type="checkbox" name="professional" value="yes" required><span>Je confirme acheter ce kit pour les besoins de mon activité professionnelle et avoir lu les <a href="/conditions-vente-kit/">conditions de vente</a>.</span></label>
+        <div class="purchase">
+          <button type="submit"><span>Continuer vers le paiement Stripe · <span class="money">49&nbsp;€</span></span></button>
+          <p class="notice">Après confirmation, téléchargez le ZIP pendant 24 h dans le navigateur utilisé pour l’achat. Vous le recevrez aussi par e-mail en pièce jointe.</p>
+          <p class="notice">Besoin d’aide&nbsp;? <a href="mailto:contact@jeremyai.fr?subject=Kit%20IA%20Dirigeant">Écrivez-moi</a>.</p>
+        </div>
+      </form>
+    </div>
+  </section>
+<section class="panel"><h2>Questions utiles</h2><details><summary>Le kit comprend-il un abonnement à un outil IA ?</summary><p>Non. Il apprend à utiliser l’assistant de votre choix. Les conditions de cet assistant s’appliquent séparément.</p></details><details><summary>Peut-on tester sur des dossiers clients ?</summary><p>Commencez sur du fictif. Ne copiez ni données personnelles ni informations confidentielles dans un assistant non approuvé. Vérifiez ses réponses avant usage.</p></details><details><summary>Quand et comment reçoit-on le fichier ?</summary><p>Après la confirmation du paiement par Stripe, le fichier ZIP est disponible pendant 24 h dans le navigateur de l’achat et envoyé en pièce jointe par e-mail. Si l’e-mail tarde, vérifiez le dossier des courriers indésirables et contactez-moi avec l’adresse utilisée lors de l’achat.</p></details><details><summary>Le kit remplace-t-il un accompagnement ?</summary><p>Il est conçu pour démarrer seul sur une tâche simple. Si vous devez connecter des outils ou déployer l’IA dans toute l’équipe, un accompagnement est une démarche distincte.</p></details></section><section class="panel"><p class="eyebrow">Pour aller plus loin</p><h2>Besoin d’un accompagnement sur votre activité ?</h2><p>Jérémy Gonin, consultant et formateur IA à Bourgoin-Jallieu, accompagne les dirigeants de TPE et PME sur des usages concrets. L’accompagnement est proposé séparément sur jeremyai.fr.</p><a class="btn" href="https://www.jeremyai.fr/accompagnement-dirigeants-ia?utm_source=jeremyai.tech&amp;utm_medium=referral&amp;utm_campaign=kit_ia_dirigeant">Voir l’accompagnement sur jeremyai.fr</a></section></main>
+<footer class="ja-footer">
+  <p>JeremyAI Tech · Guides et kits pour les professionnels par <a href="https://www.jeremyai.fr/a-propos">Jérémy Gonin</a>.</p>
+  <div class="ja-links">
+    <a href="/">Accueil</a>
+    <a href="/blog/">Articles</a>
+    <a href="/mentions-legales/">Mentions légales</a>
+    <a href="/confidentialite/">Confidentialité</a>
+    <a href="/conditions-vente-kit/">Conditions de vente du kit</a>
+    <a href="mailto:contact@jeremyai.fr">Contact</a>
+  </div>
+</footer>
 <script>
 const promptField=document.getElementById('prompt');
 const copyButton=document.getElementById('copy');
 const statusBox=document.getElementById('status');
-copyButton.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(promptField.value);statusBox.textContent='Consigne copiée.';}catch{promptField.focus();promptField.select();statusBox.textContent='Consigne sélectionnée. Utilisez la commande Copier de votre appareil.';}});
+copyButton.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(promptField.value);statusBox.textContent='Consigne copiée.';document.dispatchEvent(new CustomEvent('jeremyai:action',{detail:{name:'example_copy',page:location.pathname}}));}catch{promptField.focus();promptField.select();statusBox.textContent='Consigne sélectionnée. Utilisez la commande Copier de votre appareil.';}});
+
+const siret = document.getElementById('siret');
+const help = document.getElementById('siret-help');
+const error = document.getElementById('siret-error');
+const purchaseForm = siret.form;
+const payButton = purchaseForm.querySelector('button[type="submit"]');
+const siretMessage = 'Votre SIRET doit contenir 14 chiffres. Vous pouvez le coller avec des espaces.';
+
+function normalizeSiret() {
+  // Retirer seulement les séparateurs de groupes. Conserver les zéros et toute erreur de saisie.
+  const digits = siret.value.replace(/[ \u00a0\u202f]/g, '');
+  if (digits !== siret.value) {
+    const caret = siret.value.slice(0, siret.selectionStart).replace(/[ \u00a0\u202f]/g, '').length;
+    siret.value = digits;
+    siret.setSelectionRange(caret, caret);
+  }
+  siret.setCustomValidity('');
+  if (siret.validity.valid) {
+    siret.removeAttribute('aria-invalid');
+    error.textContent = '';
+  }
+}
+function showSiretError() {
+  siret.setCustomValidity(siretMessage);
+  siret.setAttribute('aria-invalid', 'true');
+  error.textContent = siretMessage;
+}
+siret.addEventListener('input', normalizeSiret);
+siret.addEventListener('change', normalizeSiret);
+siret.addEventListener('blur', () => {
+  normalizeSiret();
+  if (siret.value && !siret.validity.valid) showSiretError();
+});
+siret.addEventListener('invalid', showSiretError);
+help.textContent = 'Vous pouvez coller le numéro avec des espaces.';
+
+purchaseForm.addEventListener('submit', event => {
+  if (payButton.disabled) {
+    event.preventDefault();
+    return;
+  }
+  payButton.disabled = true;
+});
+window.addEventListener('pageshow', () => { payButton.disabled = false; });
 </script></body></html>

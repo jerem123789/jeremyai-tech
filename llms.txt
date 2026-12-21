@@ -1,14 +1,16 @@
 # JeremyAI Tech
 
-> Guides IA en français et kits en autonomie pour les dirigeants de TPE, artisans et indépendants. Édité par Jérémy Gonin. JeremyAI.tech publie des ressources ; JeremyAI.fr présente le conseil et la formation sur mesure.
+> Guides IA en français et kits en autonomie pour les dirigeants de TPE, artisans et indépendants. Édité par [Jérémy Gonin](https://www.jeremyai.fr/a-propos). JeremyAI.tech publie des ressources ; JeremyAI.fr présente le conseil et la formation sur mesure.
 
 La méthode : choisir une tâche à faible risque, tester sur des données fictives, mesurer le temps avec la relecture, puis décider si l’usage vaut la peine d’être conservé. L’assistant prépare un brouillon ; l’équipe vérifie et décide. Les exemples ne promettent pas un gain standard et ne remplacent pas un avis professionnel.
 
 ## Guides et méthodes
 
+- [Relancer un devis sans insister](https://www.jeremyai.tech/blog/relancer-devis-ia-tpe) — Exercice gratuit avec cas fictif, texte à relire et méthode de mesure.
+
 - [Premier usage IA en TPE : méthode en sept jours](https://www.jeremyai.tech/blog/premier-usage-ia-dirigeant-tpe) : le protocole de test et la mesure du temps.
 - [Tous les guides IA par métier](https://www.jeremyai.tech/metiers/) : index des guides par secteur.
-- [Compte rendu d’intervention](https://www.jeremyai.tech/blog/ia-pour-plombier-chauffagiste) : Plombier-chauffagiste : passez de notes de terrain à un brouillon client à relire.
+- [Compte rendu d’intervention](https://www.jeremyai.tech/blog/ia-pour-plombier-chauffagiste#compte-rendu) : Plombier-chauffagiste : passez de notes de terrain à un brouillon client à relire.
 - [Questions avant devis](https://www.jeremyai.tech/blog/ia-electricien-prompts-devis-rapports) : Électricien : repérez les données manquantes avant de chiffrer une demande.
 - [Réponse à un avis](https://www.jeremyai.tech/blog/restaurant-repondre-avis-google-ia) : Restaurateur : préparez une réponse courtoise sans ajouter de faits ni exposer le client.
 - [Annonce à relire](https://www.jeremyai.tech/blog/annonce-immobiliere-ia-methode) : Agent immobilier : structurez le texte en partant uniquement des éléments vérifiés.
@@ -18,5 +20,5 @@ La méthode : choisir une tâche à faible risque, tester sur des données ficti
 ## Offres en autonomie et accompagnement
 
 - [Catalogue des kits](https://www.jeremyai.tech/offres/) : kits proposés et conditions d’accès.
-- [Kit IA Dirigeant](https://www.jeremyai.tech/kit-ia-dirigeant/) : guide PDF, cinq consignes et fiche de suivi. Un exemple gratuit figure sur la fiche. Pour le prix et la disponibilité, consulter cette fiche.
+- [Kit IA Dirigeant](https://www.jeremyai.tech/kit-ia-dirigeant/) : guide PDF, cinq consignes et fiche de suivi. Un exemple gratuit figure sur la fiche. Achat professionnel unique à 49 € avec SIRET. Vérifier le prix et les conditions sur la fiche.
 - [Accompagnement IA des dirigeants](https://www.jeremyai.fr/accompagnement-dirigeants-ia) : prestation personnalisée sur le site distinct JeremyAI.fr.
